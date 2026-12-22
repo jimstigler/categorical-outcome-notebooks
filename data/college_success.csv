@@ -1,0 +1,401 @@
+student_id,section,study_hours,prior_gpa,homework_rate,final_score,course_outcome,pass_fail,passed,study_strategy,grade_outcome
+S001,standard,4.3,3.25,0.25,53.8,low,pass,1,tutoring,Pass (not A)
+S002,standard,7.2,2.52,0.45,60.9,middle,pass,1,study_group,Pass (not A)
+S003,support,5.1,3.22,0.79,57.9,low,pass,1,tutoring,Pass (not A)
+S004,support,9.2,3.02,0.62,65.4,middle,pass,1,study_group,A
+S005,standard,10.3,3.12,0.64,65.1,middle,pass,1,solo,Pass (not A)
+S006,support,6.8,2.47,0.76,53.5,low,fail,0,study_group,Fail
+S007,support,9.1,3.47,0.71,50.2,low,fail,0,solo,Fail
+S008,support,6.7,2.96,0.52,57.8,low,pass,1,solo,Pass (not A)
+S009,standard,9.9,1.95,0.47,45.9,low,pass,1,solo,Pass (not A)
+S010,support,7.1,2.87,0.41,53.6,low,fail,0,study_group,Fail
+S011,support,10.7,2.89,0.51,64.1,middle,pass,1,solo,Pass (not A)
+S012,support,4.5,3.02,0.52,52.1,low,fail,0,tutoring,Fail
+S013,support,4.7,3.45,0.59,71.8,middle,pass,1,solo,Pass (not A)
+S014,standard,6.3,2.21,0.82,63.2,middle,fail,0,solo,Fail
+S015,standard,11,2.78,0.68,47.2,low,pass,1,study_group,Pass (not A)
+S016,support,6,3.34,0.46,66.6,middle,fail,0,solo,Fail
+S017,standard,10.5,2.44,0.65,52.3,low,fail,0,solo,Fail
+S018,standard,13.4,3.14,0.69,100,high,pass,1,solo,A
+S019,standard,12.8,1.96,0.5,59.1,low,pass,1,study_group,Pass (not A)
+S020,standard,14.8,2.67,0.78,71.8,middle,pass,1,study_group,A
+S021,support,3.4,2.64,0.5,28.6,low,fail,0,tutoring,Fail
+S022,standard,5.9,2.88,0.74,45.6,low,fail,0,solo,Fail
+S023,support,3.4,4,0.73,65.2,middle,pass,1,tutoring,A
+S024,standard,7.6,3.53,0.31,55.7,low,fail,0,solo,Fail
+S025,support,2.5,2.26,0.25,37.5,low,pass,1,study_group,Pass (not A)
+S026,support,9,1.84,0.43,49.2,low,pass,1,study_group,Pass (not A)
+S027,standard,14.8,2.84,0.91,93.9,high,pass,1,solo,A
+S028,standard,13.2,3.27,0.58,80.1,high,fail,0,solo,Fail
+S029,standard,7.9,2.2,0.44,32.3,low,pass,1,solo,Pass (not A)
+S030,support,9.7,3.46,0.25,71.6,middle,pass,1,solo,A
+S031,support,16.1,3,0.63,85,high,pass,1,study_group,Pass (not A)
+S032,support,10.5,3.4,0.57,62.5,middle,pass,1,solo,A
+S033,standard,13,3.16,0.32,69,middle,pass,1,study_group,Pass (not A)
+S034,standard,4.8,3.12,0.38,41.7,low,fail,0,tutoring,Fail
+S035,support,7.6,3.42,0.87,58,low,pass,1,solo,A
+S036,standard,13.3,2.29,0.5,58.1,low,pass,1,tutoring,Pass (not A)
+S037,standard,10.8,3.81,0.86,67.1,middle,pass,1,solo,A
+S038,support,8.4,2.31,0.58,53.8,low,pass,1,study_group,Pass (not A)
+S039,support,5.1,3.27,0.55,50,low,fail,0,solo,Fail
+S040,support,12.1,3.01,0.56,74.1,middle,pass,1,study_group,Pass (not A)
+S041,support,7.7,3.57,0.77,79.5,high,pass,1,solo,A
+S042,support,5.9,2.47,0.25,59.6,low,fail,0,tutoring,Fail
+S043,standard,13.8,3.04,0.72,70.7,middle,pass,1,solo,A
+S044,support,5.5,2.62,0.25,51.9,low,pass,1,tutoring,Pass (not A)
+S045,standard,4.9,3.15,0.75,71.3,middle,fail,0,solo,Fail
+S046,standard,4.9,2.35,0.4,53.8,low,fail,0,solo,Fail
+S047,support,6.1,2.64,0.66,59.6,low,fail,0,solo,Fail
+S048,support,3.3,3.1,0.73,49.1,low,fail,0,solo,Fail
+S049,standard,8.6,3.29,0.75,61.9,middle,pass,1,solo,Pass (not A)
+S050,standard,4.9,2.22,0.55,48,low,fail,0,tutoring,Fail
+S051,support,8.7,3.15,0.25,55.9,low,pass,1,solo,Pass (not A)
+S052,standard,6.9,3.5,0.52,44.8,low,fail,0,tutoring,Fail
+S053,support,10.5,3.51,0.47,55.2,low,pass,1,solo,Pass (not A)
+S054,standard,6.2,2.68,0.86,75.7,high,fail,0,solo,Fail
+S055,standard,18.1,3.46,0.8,65.5,middle,pass,1,solo,A
+S056,standard,8.6,3.31,0.26,44.8,low,fail,0,solo,Fail
+S057,support,13.7,2.5,0.72,78.5,high,pass,1,study_group,A
+S058,support,6.5,2.72,0.54,57.7,low,fail,0,tutoring,Fail
+S059,support,11.1,2.65,0.83,69.6,middle,pass,1,tutoring,A
+S060,standard,4.6,1.84,0.73,47.5,low,fail,0,solo,Fail
+S061,support,9.9,3.08,0.25,57.2,low,pass,1,tutoring,Pass (not A)
+S062,standard,3.9,3.04,0.25,40.5,low,fail,0,solo,Fail
+S063,standard,11.1,3.18,0.68,62.5,middle,pass,1,study_group,Pass (not A)
+S064,support,12.4,2.3,0.83,58.8,low,pass,1,solo,Pass (not A)
+S065,support,22,2.81,0.74,85.3,high,pass,1,study_group,A
+S066,support,9.6,2.49,0.38,43.8,low,pass,1,tutoring,Pass (not A)
+S067,standard,8.3,2.34,0.25,63.6,middle,fail,0,tutoring,Fail
+S068,standard,11,3.13,0.87,60.4,middle,pass,1,study_group,A
+S069,support,10.4,2.92,0.77,71.1,middle,pass,1,solo,Pass (not A)
+S070,standard,6.8,3.12,0.25,58.9,low,pass,1,solo,Pass (not A)
+S071,standard,6.1,2.36,0.44,44.2,low,fail,0,solo,Fail
+S072,standard,8.8,2.58,0.35,39.8,low,pass,1,solo,Pass (not A)
+S073,standard,8.9,2.52,0.25,51.1,low,fail,0,study_group,Fail
+S074,support,11,2.56,0.71,70,middle,pass,1,study_group,A
+S075,support,3.6,2.12,0.25,32.8,low,fail,0,solo,Fail
+S076,support,11.3,3.24,0.5,64.9,middle,pass,1,study_group,Pass (not A)
+S077,standard,5.5,2.59,0.69,52.3,low,fail,0,solo,Fail
+S078,support,9,3.41,0.74,73.3,middle,pass,1,solo,A
+S079,standard,11.2,2.1,0.46,70.3,middle,fail,0,tutoring,Fail
+S080,standard,5.6,2.65,0.75,67.6,middle,fail,0,tutoring,Fail
+S081,standard,10.8,2.79,0.69,56.4,low,pass,1,solo,Pass (not A)
+S082,support,7.5,2.66,0.65,55.8,low,pass,1,tutoring,Pass (not A)
+S083,standard,6.7,2.88,0.28,49.2,low,fail,0,tutoring,Fail
+S084,support,10.7,2.5,0.49,77.2,high,pass,1,tutoring,Pass (not A)
+S085,standard,5,3.08,0.67,60.6,middle,pass,1,solo,Pass (not A)
+S086,standard,6.6,2.6,0.67,64.7,middle,fail,0,solo,Fail
+S087,support,5.4,2.43,0.27,49.3,low,fail,0,tutoring,Fail
+S088,standard,5.1,3.06,0.51,71.5,middle,fail,0,solo,Fail
+S089,support,15.3,2.62,0.79,69.6,middle,pass,1,study_group,A
+S090,standard,10.1,3.48,0.68,72.7,middle,pass,1,tutoring,A
+S091,standard,5.1,3.21,0.26,63,middle,pass,1,study_group,Pass (not A)
+S092,support,5.5,3.24,0.63,68.7,middle,fail,0,solo,Fail
+S093,standard,6.5,2.62,0.59,59.1,low,fail,0,tutoring,Fail
+S094,standard,16.6,2.88,0.28,80.7,high,pass,1,study_group,Pass (not A)
+S095,standard,7,2.47,0.4,51.8,low,fail,0,solo,Fail
+S096,support,14.9,2.32,0.71,59.7,low,pass,1,study_group,Pass (not A)
+S097,support,7.3,2.88,0.63,63.5,middle,fail,0,tutoring,Fail
+S098,support,14.1,2.86,0.69,78.6,high,pass,1,solo,A
+S099,standard,5,3.03,0.42,52,low,fail,0,study_group,Fail
+S100,standard,7.3,3.41,0.46,60.4,middle,fail,0,study_group,Fail
+S101,support,9.8,2.63,0.78,65.4,middle,fail,0,tutoring,Fail
+S102,support,4.3,3.36,0.59,51.6,low,pass,1,solo,Pass (not A)
+S103,standard,7.1,2.83,0.92,59.7,low,pass,1,tutoring,Pass (not A)
+S104,support,7.2,4,0.63,65.8,middle,fail,0,solo,Fail
+S105,standard,10.5,3.19,0.47,63.9,middle,fail,0,tutoring,Fail
+S106,standard,6.6,3.3,0.67,61,middle,fail,0,solo,Fail
+S107,support,19.3,2.65,0.52,90.3,high,pass,1,study_group,A
+S108,standard,7.2,2.83,0.74,56.4,low,pass,1,solo,Pass (not A)
+S109,standard,11,2.32,0.85,61.6,middle,pass,1,solo,Pass (not A)
+S110,support,7.8,2.55,0.3,69.7,middle,pass,1,solo,Pass (not A)
+S111,support,2.6,2.81,0.52,44.9,low,fail,0,study_group,Fail
+S112,standard,6.5,3.1,0.36,27.5,low,fail,0,study_group,Fail
+S113,support,10.7,3.38,0.79,73.2,middle,pass,1,solo,Pass (not A)
+S114,support,6.9,2.45,0.4,53.3,low,pass,1,solo,Pass (not A)
+S115,standard,13.6,2.29,0.53,50.6,low,pass,1,solo,Pass (not A)
+S116,standard,15.7,3.77,0.9,74,middle,pass,1,solo,A
+S117,standard,14.6,2.76,0.5,73.7,middle,pass,1,solo,Pass (not A)
+S118,standard,6.7,2.86,0.87,67.5,middle,fail,0,solo,Fail
+S119,standard,7.6,2.59,0.76,75.2,high,fail,0,study_group,Fail
+S120,support,6,2.93,0.51,68.4,middle,fail,0,solo,Fail
+S121,support,4.4,2.52,0.25,59.9,low,fail,0,tutoring,Fail
+S122,support,18.5,2.93,0.4,71.1,middle,pass,1,solo,A
+S123,standard,7.3,2.11,0.88,50.6,low,fail,0,study_group,Fail
+S124,standard,4.9,2.54,0.38,58.2,low,fail,0,tutoring,Fail
+S125,support,11.8,2.58,0.71,57.2,low,pass,1,solo,Pass (not A)
+S126,standard,5.6,3.51,0.49,56.6,low,fail,0,solo,Fail
+S127,standard,9.4,2.72,0.41,60.4,middle,pass,1,solo,Pass (not A)
+S128,support,14.3,2.78,0.55,78.7,high,fail,0,study_group,Fail
+S129,support,15.8,3.28,0.29,58.9,low,fail,0,study_group,Fail
+S130,support,15.5,2.27,0.54,55.5,low,pass,1,study_group,Pass (not A)
+S131,support,13.3,3.24,0.88,90.3,high,pass,1,study_group,A
+S132,support,10,3.29,0.64,67.4,middle,pass,1,solo,A
+S133,support,6.7,3.69,0.53,73.7,middle,pass,1,solo,Pass (not A)
+S134,support,8.9,2.97,0.56,74.6,middle,pass,1,tutoring,Pass (not A)
+S135,standard,20.2,3.12,0.74,81.2,high,pass,1,study_group,A
+S136,standard,8.2,2.87,0.56,63.2,middle,pass,1,solo,Pass (not A)
+S137,standard,12.1,2.87,0.29,57.9,low,pass,1,study_group,Pass (not A)
+S138,standard,8,3.27,0.58,51.9,low,fail,0,solo,Fail
+S139,standard,15.2,3.62,0.61,68.8,middle,pass,1,solo,A
+S140,support,6.4,3.33,0.64,69.1,middle,pass,1,solo,Pass (not A)
+S141,standard,4.8,3.62,0.56,53.9,low,fail,0,solo,Fail
+S142,support,8.2,2.43,0.45,64.2,middle,fail,0,solo,Fail
+S143,support,13.5,2.77,0.67,58,low,pass,1,study_group,A
+S144,standard,10.1,2.45,0.25,61.2,middle,pass,1,solo,Pass (not A)
+S145,standard,6.7,2.83,0.58,41.5,low,fail,0,study_group,Fail
+S146,standard,16,2.94,0.66,68.6,middle,pass,1,tutoring,Pass (not A)
+S147,standard,14.4,2.88,0.57,76.6,high,pass,1,solo,Pass (not A)
+S148,standard,15.8,3.65,0.69,72.3,middle,fail,0,study_group,Fail
+S149,support,6,2.26,0.26,53.7,low,pass,1,tutoring,Pass (not A)
+S150,standard,9.2,2.69,0.32,49.4,low,fail,0,study_group,Fail
+S151,standard,5.9,3.14,0.25,56.5,low,fail,0,tutoring,Fail
+S152,support,12.2,3.79,0.89,76.3,high,pass,1,solo,A
+S153,support,19.1,3.58,0.78,75.3,high,pass,1,solo,A
+S154,standard,2.9,1.81,0.53,23.7,low,pass,1,study_group,Pass (not A)
+S155,standard,6.7,2.07,0.52,48,low,fail,0,solo,Fail
+S156,support,7.7,2.99,0.57,64.1,middle,pass,1,solo,Pass (not A)
+S157,support,8.8,3.06,0.45,76.6,high,pass,1,solo,Pass (not A)
+S158,standard,11.8,3.05,0.61,67.9,middle,pass,1,solo,Pass (not A)
+S159,standard,10.7,3.5,0.47,72.7,middle,pass,1,solo,A
+S160,support,12.5,3.11,0.57,79.5,high,pass,1,solo,Pass (not A)
+S161,standard,4.1,3.13,0.52,42.1,low,pass,1,solo,Pass (not A)
+S162,standard,10.2,2.97,0.45,45,low,pass,1,solo,Pass (not A)
+S163,support,5,3.5,0.7,68.8,middle,pass,1,solo,Pass (not A)
+S164,standard,5.7,2.64,0.55,56.7,low,pass,1,solo,Pass (not A)
+S165,standard,7.9,2.18,0.72,46.5,low,pass,1,solo,A
+S166,support,7.2,2.87,0.56,77.1,high,pass,1,solo,Pass (not A)
+S167,standard,9.5,1.93,0.46,52.4,low,fail,0,study_group,Fail
+S168,support,14.6,2.51,0.7,75.3,high,pass,1,study_group,Pass (not A)
+S169,standard,6.1,3.23,0.82,63.4,middle,pass,1,solo,A
+S170,support,5.5,3.34,0.8,72.7,middle,pass,1,solo,Pass (not A)
+S171,standard,10.8,2.8,0.42,52.6,low,pass,1,solo,Pass (not A)
+S172,support,15.2,2.99,0.48,75,high,pass,1,solo,Pass (not A)
+S173,standard,8.8,3.36,0.63,59.3,low,pass,1,solo,A
+S174,standard,7.1,2.31,0.25,44.5,low,fail,0,study_group,Fail
+S175,support,4.5,2.97,0.48,63,middle,fail,0,tutoring,Fail
+S176,standard,3.3,3.19,0.27,54.2,low,pass,1,solo,Pass (not A)
+S177,support,11.5,2.79,0.31,69.3,middle,fail,0,solo,Fail
+S178,support,5.9,2.83,0.25,57.5,low,fail,0,solo,Fail
+S179,standard,7.1,3.01,0.76,62,middle,fail,0,tutoring,Fail
+S180,support,4.4,2.54,0.43,49.5,low,fail,0,study_group,Fail
+S181,standard,5.5,2.11,0.31,37,low,fail,0,tutoring,Fail
+S182,standard,3.8,3.75,0.72,66.5,middle,pass,1,solo,A
+S183,support,6.3,2.75,0.36,66.4,middle,fail,0,study_group,Fail
+S184,support,8.8,2.88,0.6,51.1,low,pass,1,tutoring,Pass (not A)
+S185,standard,6.7,2.64,0.49,51.2,low,fail,0,solo,Fail
+S186,standard,15.1,2.67,0.6,91.1,high,pass,1,study_group,Pass (not A)
+S187,standard,15.8,2.79,0.59,67.2,middle,pass,1,solo,Pass (not A)
+S188,standard,10.5,2.86,0.83,92.5,high,fail,0,study_group,Fail
+S189,standard,8.2,3.1,0.69,67,middle,pass,1,solo,Pass (not A)
+S190,standard,14.8,3.48,0.48,55.3,low,pass,1,study_group,Pass (not A)
+S191,standard,9,3.47,0.77,60.4,middle,pass,1,solo,A
+S192,support,2.7,1.72,0.47,56.3,low,pass,1,tutoring,Pass (not A)
+S193,standard,4.1,3.46,0.51,67.2,middle,fail,0,solo,Fail
+S194,standard,5.7,2.92,0.27,57.3,low,fail,0,tutoring,Fail
+S195,standard,16.6,2.84,0.47,75.6,high,pass,1,study_group,A
+S196,standard,6.2,2.57,0.25,59.1,low,fail,0,tutoring,Fail
+S197,standard,17,2.81,0.36,62.7,middle,pass,1,study_group,Pass (not A)
+S198,standard,7,3.84,0.66,77,high,fail,0,solo,Fail
+S199,support,5.6,2.67,0.42,66.1,middle,pass,1,solo,Pass (not A)
+S200,support,7.6,2.74,0.62,38.1,low,pass,1,tutoring,Pass (not A)
+S201,support,9.9,2.97,0.71,72.2,middle,pass,1,tutoring,Pass (not A)
+S202,standard,10,2.34,0.25,39.2,low,pass,1,study_group,Pass (not A)
+S203,standard,10.2,3.32,0.4,53.9,low,pass,1,study_group,A
+S204,support,5.8,3.59,0.63,59,low,fail,0,solo,Fail
+S205,support,8.2,3.12,0.76,66.6,middle,fail,0,solo,Fail
+S206,standard,8.7,2.95,0.25,66.5,middle,pass,1,study_group,Pass (not A)
+S207,standard,4.1,2.74,0.51,39.5,low,fail,0,study_group,Fail
+S208,standard,4.8,3.88,0.27,47.5,low,fail,0,solo,Fail
+S209,standard,6.8,3.84,0.39,57,low,pass,1,solo,Pass (not A)
+S210,support,10.1,2.25,0.48,59.9,low,pass,1,study_group,Pass (not A)
+S211,standard,16,2.56,0.61,78.6,high,pass,1,tutoring,A
+S212,standard,4.5,2.43,0.59,42.9,low,fail,0,study_group,Fail
+S213,standard,6.3,2.69,0.26,45.4,low,fail,0,tutoring,Fail
+S214,standard,8.3,2.65,0.25,52,low,fail,0,solo,Fail
+S215,standard,10.1,2.87,0.25,67.9,middle,pass,1,study_group,Pass (not A)
+S216,support,8,3.23,0.86,80.8,high,fail,0,solo,Fail
+S217,standard,12.1,3.2,0.46,77.2,high,pass,1,study_group,A
+S218,support,11.7,2.81,0.31,66.9,middle,pass,1,study_group,Pass (not A)
+S219,support,7.5,2.99,0.55,72.3,middle,pass,1,study_group,A
+S220,support,11.1,3.27,0.63,85.9,high,fail,0,solo,Fail
+S221,standard,8.3,3.26,0.91,72.7,middle,pass,1,study_group,Pass (not A)
+S222,support,6.1,2.98,0.6,69.5,middle,pass,1,solo,Pass (not A)
+S223,support,4.2,2.54,0.53,61.7,middle,fail,0,tutoring,Fail
+S224,standard,19,2.77,0.67,72.8,middle,pass,1,study_group,A
+S225,support,9.9,3.17,0.61,81.2,high,pass,1,solo,Pass (not A)
+S226,standard,10.4,3.38,0.54,79.5,high,pass,1,solo,Pass (not A)
+S227,support,7.2,2.68,0.68,65.5,middle,pass,1,solo,Pass (not A)
+S228,support,6.9,2.84,0.33,48.7,low,fail,0,solo,Fail
+S229,standard,10.2,1.81,0.37,57.8,low,pass,1,tutoring,Pass (not A)
+S230,standard,11.5,2.64,0.71,74,middle,pass,1,solo,A
+S231,standard,8.6,3.15,0.3,54.4,low,fail,0,tutoring,Fail
+S232,standard,9.8,3.79,0.66,67.4,middle,pass,1,solo,A
+S233,standard,2.7,3.49,0.55,54.1,low,pass,1,solo,Pass (not A)
+S234,standard,7.7,2.73,0.38,36,low,pass,1,solo,Pass (not A)
+S235,support,13.7,2.72,0.36,82.8,high,pass,1,study_group,Pass (not A)
+S236,standard,14,3.26,0.25,79,high,pass,1,solo,A
+S237,standard,4.6,2.68,0.47,42.1,low,pass,1,solo,Pass (not A)
+S238,standard,7.6,2.47,0.25,50.4,low,fail,0,tutoring,Fail
+S239,standard,11.9,3.79,0.83,66.1,middle,pass,1,solo,A
+S240,standard,5.8,2.87,0.58,49,low,fail,0,tutoring,Fail
+S241,standard,9.1,2.56,0.47,56.7,low,pass,1,solo,Pass (not A)
+S242,standard,14.2,3.32,0.72,81.4,high,fail,0,solo,Fail
+S243,standard,9.5,2.65,0.25,50.1,low,pass,1,tutoring,Pass (not A)
+S244,standard,1.8,2.7,0.25,47.1,low,fail,0,solo,Fail
+S245,standard,12.8,3.58,0.57,66.6,middle,pass,1,solo,A
+S246,standard,8.8,2.78,0.39,40.7,low,fail,0,tutoring,Fail
+S247,support,17.6,3.41,0.67,94.7,high,pass,1,solo,A
+S248,standard,9.4,3.94,0.66,36.2,low,pass,1,solo,Pass (not A)
+S249,standard,5.8,3.42,0.7,64.3,middle,pass,1,solo,Pass (not A)
+S250,support,12.5,3.33,0.88,77.8,high,pass,1,study_group,A
+S251,standard,2.3,2.95,0.25,50.9,low,fail,0,solo,Fail
+S252,support,14.8,3.35,0.58,82.5,high,pass,1,study_group,A
+S253,standard,8.6,2.01,0.71,44.6,low,pass,1,study_group,Pass (not A)
+S254,standard,3.9,3.41,0.55,64.1,middle,pass,1,study_group,Pass (not A)
+S255,support,3.4,3.25,0.35,64.7,middle,pass,1,tutoring,Pass (not A)
+S256,support,6.2,2.25,0.25,43.4,low,fail,0,tutoring,Fail
+S257,standard,15.1,3.13,0.58,67.1,middle,pass,1,study_group,A
+S258,standard,9.4,3.04,0.9,69.5,middle,pass,1,solo,Pass (not A)
+S259,support,11.9,3.37,0.56,77.7,high,pass,1,solo,Pass (not A)
+S260,standard,17.6,3.6,0.56,74.7,middle,pass,1,solo,A
+S261,support,5.3,2.74,0.69,63.2,middle,pass,1,tutoring,Pass (not A)
+S262,support,7.2,3.28,0.59,66.7,middle,pass,1,solo,Pass (not A)
+S263,support,16.7,2.02,0.5,79.8,high,pass,1,study_group,Pass (not A)
+S264,standard,2.4,3.25,0.45,38.2,low,fail,0,solo,Fail
+S265,standard,14.9,2.56,0.74,81.5,high,pass,1,study_group,A
+S266,standard,12.5,2.27,0.28,56.3,low,fail,0,study_group,Fail
+S267,support,9,2.65,0.53,56.4,low,pass,1,study_group,Pass (not A)
+S268,standard,9.8,2.68,0.48,70.6,middle,pass,1,solo,Pass (not A)
+S269,support,8,2.48,0.25,46.8,low,pass,1,solo,Pass (not A)
+S270,support,23.1,3.18,0.76,92.1,high,pass,1,study_group,A
+S271,standard,18.5,2.65,0.64,70.7,middle,pass,1,solo,A
+S272,support,3.2,2.63,0.55,48.1,low,fail,0,solo,Fail
+S273,support,6.5,1.81,0.25,46.6,low,pass,1,tutoring,Pass (not A)
+S274,standard,11.1,3.43,0.34,76.1,high,pass,1,study_group,Pass (not A)
+S275,standard,7.8,2.17,0.46,59.8,low,fail,0,solo,Fail
+S276,standard,11.3,3.62,0.39,66.7,middle,pass,1,study_group,A
+S277,standard,9.6,2.6,0.5,61.8,middle,pass,1,solo,Pass (not A)
+S278,support,10.2,3.36,0.83,77.3,high,pass,1,study_group,Pass (not A)
+S279,support,3.7,3.33,0.43,52.5,low,fail,0,solo,Fail
+S280,standard,7.5,2.94,0.3,55.5,low,pass,1,tutoring,Pass (not A)
+S281,support,11.6,2.59,0.28,61.9,middle,pass,1,solo,Pass (not A)
+S282,support,7,2.78,0.37,68.9,middle,pass,1,solo,Pass (not A)
+S283,standard,7.2,3.71,0.25,32.1,low,pass,1,solo,Pass (not A)
+S284,standard,9.7,3.64,0.68,78.1,high,pass,1,study_group,Pass (not A)
+S285,standard,7.1,3.07,0.34,39.3,low,pass,1,study_group,Pass (not A)
+S286,standard,6,3.41,0.64,66.9,middle,pass,1,solo,A
+S287,standard,8.9,3.22,0.65,71.6,middle,fail,0,solo,Fail
+S288,support,9.2,3.13,0.25,73.2,middle,pass,1,solo,Pass (not A)
+S289,support,13.4,2.22,0.46,56.6,low,pass,1,solo,A
+S290,support,11.3,2.78,0.54,62.5,middle,pass,1,study_group,Pass (not A)
+S291,standard,9.6,1.7,0.52,45.2,low,pass,1,study_group,Pass (not A)
+S292,standard,23.3,2.62,0.81,92.7,high,pass,1,study_group,A
+S293,standard,9.6,2.73,0.54,62,middle,pass,1,study_group,Pass (not A)
+S294,support,5,2.82,0.41,57.3,low,pass,1,tutoring,Pass (not A)
+S295,standard,3.8,3.01,0.45,48.3,low,fail,0,study_group,Fail
+S296,standard,6.6,3.03,0.25,54.5,low,pass,1,solo,Pass (not A)
+S297,support,3.8,3.17,0.72,45.3,low,pass,1,solo,A
+S298,support,5.1,2.62,0.26,47.8,low,fail,0,solo,Fail
+S299,support,10.4,2.19,0.29,43.4,low,pass,1,solo,Pass (not A)
+S300,support,10.3,3.49,0.64,61.5,middle,fail,0,study_group,Fail
+S301,standard,8.5,3.6,0.33,62.7,middle,pass,1,tutoring,Pass (not A)
+S302,support,5.5,2.8,0.85,61.6,middle,fail,0,solo,Fail
+S303,support,11.9,2.84,0.65,81.2,high,fail,0,solo,Fail
+S304,support,5.4,2.93,0.45,53.3,low,fail,0,solo,Fail
+S305,standard,8.8,3.43,0.77,64.8,middle,pass,1,solo,Pass (not A)
+S306,standard,6.5,3.31,0.38,70.6,middle,pass,1,study_group,Pass (not A)
+S307,standard,16,3.16,0.25,73.8,middle,pass,1,tutoring,Pass (not A)
+S308,support,12.9,3.64,0.92,84.9,high,pass,1,solo,A
+S309,support,11.2,3.95,0.53,73.4,middle,pass,1,tutoring,A
+S310,support,4.6,2.67,0.37,70.1,middle,pass,1,solo,Pass (not A)
+S311,standard,5.3,3.33,0.33,63.6,middle,pass,1,study_group,Pass (not A)
+S312,standard,7.9,2.95,0.46,39.3,low,pass,1,study_group,Pass (not A)
+S313,standard,4.3,3.32,0.87,61,middle,pass,1,solo,Pass (not A)
+S314,standard,20.9,3.19,0.74,71.6,middle,pass,1,study_group,A
+S315,standard,11.7,2.71,0.84,66.8,middle,fail,0,solo,Fail
+S316,standard,14.2,2.54,0.72,76.3,high,pass,1,tutoring,Pass (not A)
+S317,support,4.6,2.5,0.49,64.4,middle,fail,0,solo,Fail
+S318,support,7,2.1,0.74,58,low,fail,0,solo,Fail
+S319,standard,15.9,2.5,0.62,47.7,low,pass,1,study_group,Pass (not A)
+S320,standard,3.9,2.26,0.25,39.5,low,fail,0,tutoring,Fail
+S321,standard,9,2.8,0.43,55.7,low,fail,0,solo,Fail
+S322,standard,5.5,2.71,0.67,57.2,low,pass,1,solo,Pass (not A)
+S323,support,8.6,3.3,0.81,77.6,high,pass,1,study_group,A
+S324,support,7.2,2.3,0.29,43.8,low,pass,1,tutoring,Pass (not A)
+S325,support,10.3,3.85,0.87,81.2,high,pass,1,solo,A
+S326,standard,8.4,3.01,0.63,65.2,middle,pass,1,solo,Pass (not A)
+S327,standard,10.5,3.04,0.67,66,middle,fail,0,solo,Fail
+S328,support,4.5,2.64,0.67,69,middle,fail,0,solo,Fail
+S329,standard,9.4,2.26,0.25,45.4,low,pass,1,solo,Pass (not A)
+S330,standard,6.7,3.23,0.27,49.2,low,fail,0,solo,Fail
+S331,standard,7.3,3.18,0.32,42.6,low,pass,1,solo,Pass (not A)
+S332,support,15.7,3.02,0.61,77,high,pass,1,study_group,Pass (not A)
+S333,support,9.3,3.81,0.83,82.5,high,pass,1,solo,Pass (not A)
+S334,support,8,2.99,0.46,45.7,low,pass,1,tutoring,Pass (not A)
+S335,standard,5.2,3.03,0.34,58.2,low,pass,1,solo,Pass (not A)
+S336,support,15.5,2.9,0.6,61.1,middle,fail,0,solo,Fail
+S337,support,6.9,2.77,0.31,50.4,low,pass,1,solo,Pass (not A)
+S338,standard,10.5,3.07,0.43,44.7,low,pass,1,solo,Pass (not A)
+S339,support,9.6,2.97,0.47,56.3,low,pass,1,solo,Pass (not A)
+S340,support,9.6,2.68,0.25,56.7,low,pass,1,solo,Pass (not A)
+S341,support,14.3,2.31,0.54,71.8,middle,pass,1,solo,Pass (not A)
+S342,support,9.2,2.22,0.61,59.3,low,pass,1,study_group,Pass (not A)
+S343,support,5.7,2.41,0.51,55.5,low,fail,0,tutoring,Fail
+S344,standard,4.2,2.78,0.6,53.6,low,fail,0,tutoring,Fail
+S345,standard,2.4,3.65,0.57,55.7,low,pass,1,solo,A
+S346,standard,9.1,2.76,0.31,44.8,low,pass,1,study_group,Pass (not A)
+S347,standard,13.9,2.89,0.38,52.7,low,pass,1,study_group,Pass (not A)
+S348,support,10.4,2.46,0.62,78.4,high,pass,1,study_group,Pass (not A)
+S349,support,6.9,3.56,0.92,69.6,middle,fail,0,study_group,Fail
+S350,support,17.6,2.63,0.77,90.1,high,pass,1,study_group,Pass (not A)
+S351,standard,4.8,3.02,0.34,38.9,low,fail,0,tutoring,Fail
+S352,support,5.3,2.18,0.47,56,low,fail,0,tutoring,Fail
+S353,standard,9.1,2.73,0.58,53.2,low,pass,1,tutoring,Pass (not A)
+S354,standard,10.7,2.5,0.25,61.5,middle,pass,1,tutoring,Pass (not A)
+S355,standard,6.6,3.26,0.6,55.3,low,pass,1,study_group,Pass (not A)
+S356,support,14.7,2.9,0.61,71.5,middle,pass,1,study_group,A
+S357,standard,10.7,2.73,0.5,50.2,low,fail,0,tutoring,Fail
+S358,standard,12.7,3.42,0.69,64.8,middle,pass,1,tutoring,A
+S359,support,6,3.45,0.73,60.4,middle,pass,1,solo,Pass (not A)
+S360,support,5,3.17,0.31,53.1,low,fail,0,study_group,Fail
+S361,support,9.4,2,0.37,49.4,low,pass,1,tutoring,Pass (not A)
+S362,support,7,2.3,0.46,57.7,low,fail,0,study_group,Fail
+S363,support,13.3,2.03,0.58,60.3,middle,pass,1,study_group,Pass (not A)
+S364,support,8.8,3.34,0.59,64.5,middle,pass,1,solo,A
+S365,standard,1.2,2.85,0.68,61.6,middle,fail,0,solo,Fail
+S366,support,8.7,2.78,0.84,70,middle,pass,1,solo,A
+S367,support,9,2.98,0.57,72.2,middle,pass,1,solo,A
+S368,standard,8.8,3.35,0.82,75.8,high,pass,1,solo,A
+S369,support,2.7,2.85,0.35,49.9,low,fail,0,solo,Fail
+S370,support,7.9,2.79,0.33,55.6,low,fail,0,study_group,Fail
+S371,support,9.7,2.89,0.69,66.5,middle,pass,1,solo,Pass (not A)
+S372,standard,7.1,3.68,0.32,62.5,middle,pass,1,tutoring,A
+S373,standard,15.2,3.23,0.46,56.3,low,pass,1,solo,Pass (not A)
+S374,support,10.8,2.95,0.53,59,low,pass,1,solo,Pass (not A)
+S375,standard,15.5,3.11,0.66,70.7,middle,pass,1,study_group,A
+S376,support,15.2,3.4,0.83,78.5,high,pass,1,study_group,A
+S377,standard,18.2,3.29,0.68,81.3,high,pass,1,study_group,A
+S378,standard,7.4,2.59,0.25,43.1,low,fail,0,solo,Fail
+S379,support,12,3.43,0.74,74.7,middle,pass,1,solo,A
+S380,standard,4.7,2.22,0.38,44.1,low,fail,0,tutoring,Fail
+S381,standard,7.2,2.39,0.77,59.8,low,pass,1,study_group,Pass (not A)
+S382,support,11.3,3.09,0.8,64.7,middle,pass,1,study_group,A
+S383,standard,5.6,3.03,0.25,47.8,low,pass,1,solo,Pass (not A)
+S384,standard,13.8,2.45,0.47,70.7,middle,pass,1,study_group,Pass (not A)
+S385,support,10.8,1.72,0.42,48.6,low,pass,1,tutoring,Pass (not A)
+S386,standard,2.4,2.36,0.27,34,low,pass,1,study_group,Pass (not A)
+S387,standard,5.1,3.32,0.61,55.3,low,pass,1,solo,Pass (not A)
+S388,standard,9.1,3.36,0.38,59,low,pass,1,study_group,Pass (not A)
+S389,support,14,3.07,0.77,69.9,middle,pass,1,study_group,Pass (not A)
+S390,standard,2.6,3.08,0.29,56.7,low,fail,0,solo,Fail
+S391,support,16.3,2.85,0.47,80.8,high,fail,0,study_group,Fail
+S392,support,4.7,2.21,0.25,47.2,low,fail,0,tutoring,Fail
+S393,support,9.7,2.14,0.62,60.9,middle,fail,0,study_group,Fail
+S394,standard,8.1,2.78,0.32,45.8,low,fail,0,tutoring,Fail
+S395,standard,10.6,3.46,0.8,66.5,middle,pass,1,study_group,Pass (not A)
+S396,standard,7.5,2.29,0.54,65.1,middle,pass,1,study_group,Pass (not A)
+S397,support,10.6,1.96,0.25,48.6,low,fail,0,study_group,Fail
+S398,standard,10,3.1,0.37,77.7,high,pass,1,study_group,A
+S399,standard,11.5,2.26,0.25,56.6,low,fail,0,tutoring,Fail
+S400,standard,4.3,2.88,0.44,46.8,low,fail,0,solo,Fail

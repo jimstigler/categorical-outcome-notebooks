@@ -15,6 +15,26 @@ The current sequence focuses on **binary outcomes**, using whether a college stu
 
 Throughout, students revisit sum of squared errors (SSE), mean squared error/Brier score, and proportional reduction in error (PRE). The sequence emphasizes the difference between fitting models and evaluating how they predict new cases.
 
+## Dataset
+
+The canonical simulated teaching dataset is [`data/college_success.csv`](data/college_success.csv). To load it directly in R:
+
+```r
+college_success <- read.csv("https://raw.githubusercontent.com/jimstigler/categorical-outcome-notebooks/main/data/college_success.csv")
+```
+
+The CSV preserves the 400 students and all 10 original variables, in their original order, from the published Google Sheet used by Parts 1–5. On December 21, 2026, one additional categorical variable, `grade_outcome`, was appended for studying outcomes with more than two categories:
+
+| Grade outcome | Count | Proportion |
+| --- | ---: | ---: |
+| Fail | 141 | 0.3525 |
+| Pass (not A) | 179 | 0.4475 |
+| A | 80 | 0.2000 |
+
+The new outcome is a simulated grade category, not a recoding of `final_score` or `course_outcome`. All students with `passed = 0` are assigned Fail. Among the students with `passed = 1`, the 80 highest simulated scores are assigned A and the others Pass (not A). The score is 0.65 times standardized study hours + 0.60 times standardized prior GPA + 0.40 times standardized homework rate + independent standard normal noise (Python `random.Random(32).gauss(0, 1)` in original row order; predictors standardized among passing students using population standard deviations). These choices create a relationship with the predictors without determining the grade exactly. Thus combining A and Pass (not A) always recovers the original binary `passed` outcome. For grade prediction use predictors known before the outcome, not `passed`, `pass_fail`, `final_score`, or `course_outcome`.
+
+The original CSV was downloaded directly from the [published Google Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRF5lUbdrXBy82I2CvcbStMsF_0UkSehi1So65H-GE_haljGVcoADd_PiOdMfh9zBEkywChzRgolj3P/pub?output=csv). All 4,000 original data values and the original row order were verified unchanged.
+
 ## Using the notebooks
 
 These are **instructional drafts, not a tested software release**. They use R in a Jupyter/CourseKata environment and may depend on CourseKata-specific packages, hosted datasets, and browser-based interactive figures. An internet connection is generally needed to access those resources.
