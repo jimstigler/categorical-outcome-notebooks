@@ -23,7 +23,7 @@ The canonical simulated teaching dataset is [`data/college_success.csv`](data/co
 college_success <- read.csv("https://raw.githubusercontent.com/jimstigler/categorical-outcome-notebooks/main/data/college_success.csv")
 ```
 
-The CSV preserves the 400 students and all 10 original variables, in their original order, from the published Google Sheet used by Parts 1–5. On December 21, 2026, one additional categorical variable, `grade_outcome`, was appended for studying outcomes with more than two categories:
+The CSV preserves the 400 students from the published Google Sheet used by Parts 1–5. On December 21, 2026, we appended one new categorical variable, `grade_outcome`, for studying outcomes with more than two categories. We then removed two unused legacy outcome variables, `final_score` and `course_outcome`, to avoid conflicting interpretations. The canonical dataset now contains nine variables: `student_id`, `section`, `study_hours`, `prior_gpa`, `homework_rate`, `pass_fail`, `passed`, `study_strategy`, and `grade_outcome`.
 
 | Grade outcome | Count | Proportion |
 | --- | ---: | ---: |
@@ -31,9 +31,9 @@ The CSV preserves the 400 students and all 10 original variables, in their origi
 | Pass (not A) | 179 | 0.4475 |
 | A | 80 | 0.2000 |
 
-The new outcome is a simulated grade category, not a recoding of `final_score` or `course_outcome`. All students with `passed = 0` are assigned Fail. Among the students with `passed = 1`, the 80 highest simulated scores are assigned A and the others Pass (not A). The score is 0.65 times standardized study hours + 0.60 times standardized prior GPA + 0.40 times standardized homework rate + independent standard normal noise (Python `random.Random(32).gauss(0, 1)` in original row order; predictors standardized among passing students using population standard deviations). These choices create a relationship with the predictors without determining the grade exactly. Thus combining A and Pass (not A) always recovers the original binary `passed` outcome. For grade prediction use predictors known before the outcome, not `passed`, `pass_fail`, `final_score`, or `course_outcome`.
+The new outcome is a simulated grade category, not a recoding of the removed legacy outcome variables. All students with `passed = 0` are assigned Fail. Among the students with `passed = 1`, the 80 highest simulated scores are assigned A and the others Pass (not A). The score is 0.65 times standardized study hours + 0.60 times standardized prior GPA + 0.40 times standardized homework rate + independent standard normal noise (Python `random.Random(32).gauss(0, 1)` in original row order; predictors standardized among passing students using population standard deviations). These choices create a relationship with the predictors without determining the grade exactly. Thus combining A and Pass (not A) always recovers the original binary `passed` outcome. For grade prediction use predictors known before the outcome, not `passed` or `pass_fail`.
 
-The original CSV was downloaded directly from the [published Google Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRF5lUbdrXBy82I2CvcbStMsF_0UkSehi1So65H-GE_haljGVcoADd_PiOdMfh9zBEkywChzRgolj3P/pub?output=csv). All 4,000 original data values and the original row order were verified unchanged.
+The original CSV was downloaded directly from the [published Google Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRF5lUbdrXBy82I2CvcbStMsF_0UkSehi1So65H-GE_haljGVcoADd_PiOdMfh9zBEkywChzRgolj3P/pub?output=csv). All 3,200 values of the eight retained original variables, the 400 new grade values, and the original row order were verified unchanged during cleanup. The earlier 11-column dataset remains available in the Git history.
 
 ## Using the notebooks
 
