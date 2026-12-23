@@ -1,0 +1,59 @@
+name: Validate Notebook 7 draft
+on:
+  push:
+    branches: [notebook-7-validation]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - name: Install R dependencies
+        run: Rscript -e 'install.packages(c("coursekata", "dplyr", "ranger", "jsonlite"))'
+      - name: Run notebook calculations
+        shell: bash
+        run: |
+          Rscript - <<'RS'
+          suppressMessages(library(coursekata))
+          suppressMessages(library(dplyr))
+          suppressMessages(library(ranger))
+          college_success <- read.csv("data/college_success.csv")
+          college_success$grade_outcome <- factor(
+            college_success$grade_outcome,
+            levels = c("Fail", "Pass (not A)", "A")
+          )
+          source("https://raw.githubusercontent.com/coursekata/beta-functions/3ee2eed73167e076d5f3449ed509eeb52d749edf/supertree.R")
+          nb <- jsonlite::fromJSON("Categorical Outcomes Part 7 v1.ipynb", simplifyVector = FALSE)
+          code_cells <- Filter(function(cell) cell$cell_type == "code", nb$cells)
+          for (cell in code_cells[-1]) {
+            cat("\nExecuting ", cell$id, "\n", sep = "")
+            expr <- parse(text = paste(cell$source, collapse = "\n"))
+            for (e in expr) {
+              result <- withVisible(eval(e, envir = .GlobalEnv))
+              if (result$visible) print(result$value)
+            }
+          }
+          close <- function(a, b) stopifnot(abs(a - b) < 1e-7)
+          close(empty_gini, .6354875)
+          close(split_brier, .5682039880758536)
+          close(PRE, .10587700296881741)
+          info <- treeInfo(grade_tree)
+          stopifnot(info$splitvarName[1] == "study_hours")
+          close(info$splitval[1], 8.35)
+          expected <- rbind(c(109, 71, 11)/191, c(32, 108, 69)/209)
+          actual <- predict(grade_tree, data = new_students)$predictions[, c("Fail", "Pass (not A)", "A")]
+          stopifnot(max(abs(expected - actual)) < 1e-7)
+          cat("\nIntended three-predictor capstone solution:\n")
+          completed_model <- ranger(
+            grade_outcome ~ study_hours + prior_gpa + homework_rate,
+            data = college_success, probability = TRUE,
+            num.trees = 500, mtry = 1, min.node.size = 30, seed = 32
+          )
+          supertree(completed_model)
+          cat("\nNotebook 7 computational cells and intended capstone solution passed.\n")
+          RS
