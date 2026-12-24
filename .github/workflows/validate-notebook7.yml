@@ -1,11 +1,11 @@
-name: Compare Notebook 7 forests
+name: Validate single multicategory supertree
 on:
   push:
     branches: [notebook-7-validation]
 permissions:
   contents: read
 jobs:
-  compare:
+  validate:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
@@ -15,36 +15,71 @@ jobs:
           use-public-rspm: true
       - name: Install ranger
         run: Rscript -e 'install.packages("ranger")'
-      - name: Compare OOB scores
+      - name: Test single trees and ensemble compatibility
         shell: bash
         run: |
           Rscript - <<'RS'
           library(ranger)
+          library(rpart)
           college_success <- read.csv("data/college_success.csv")
           college_success$grade_outcome <- factor(
             college_success$grade_outcome,
             levels = c("Fail", "Pass (not A)", "A")
           )
-          source("https://raw.githubusercontent.com/coursekata/beta-functions/3ee2eed73167e076d5f3449ed509eeb52d749edf/supertree.R")
-          gpa <- ranger(grade_outcome ~ study_hours + prior_gpa,
-            data = college_success, probability = TRUE, num.trees = 500,
-            mtry = 1, min.node.size = 30, seed = 32)
-          homework <- ranger(grade_outcome ~ study_hours + homework_rate,
-            data = college_success, probability = TRUE, num.trees = 500,
-            mtry = 1, min.node.size = 30, seed = 32)
-          both <- ranger(grade_outcome ~ study_hours + prior_gpa + homework_rate,
-            data = college_success, probability = TRUE, num.trees = 500,
-            mtry = 1, min.node.size = 30, seed = 32)
-          supertree(gpa, digits = 6)
-          supertree(homework, digits = 6)
-          supertree(both, digits = 6)
-          y <- college_success$grade_outcome
-          empty_brier <- 1 - sum(prop.table(table(y))^2)
-          for (m in list(gpa, homework, both)) {
-            p <- m$predictions
-            b <- mean(((y == "Fail") - p[, "Fail"])^2 +
-                      ((y == "Pass (not A)") - p[, "Pass (not A)"])^2 +
-                      ((y == "A") - p[, "A"])^2)
-            cat(sprintf("Direct confirmation: Brier %.6f; PRE %.6f\n", b, 1-b/empty_brier))
+          source("https://raw.githubusercontent.com/coursekata/beta-functions/main/supertree.R")
+          old_supertree <- supertree
+          source("https://raw.githubusercontent.com/coursekata/beta-functions/901a606488859dc2115d17f0851df36c4b1ce40d/supertree.R")
+          outer <- function(...) stop("masked outer called")
+          grade_tree <- ranger(grade_outcome ~ study_hours + prior_gpa,
+            data = college_success, probability = TRUE, num.trees = 1,
+            mtry = 2, replace = FALSE, sample.fraction = 1, max.depth = 1,
+            min.node.size = 30, seed = 32)
+          out <- capture.output(supertree(grade_tree))
+          cat(out, sep = "\n")
+          stat <- function(output, key) as.numeric(trimws(sub(paste0("^ *", key, ": *"), "",
+            grep(paste0("^ *", key, ":"), output, value = TRUE))))
+          stopifnot(any(grepl("study_hours <= 8.35", out, fixed = TRUE)),
+            any(grepl("YES (n = 191)", out, fixed = TRUE)),
+            any(grepl("NO  (n = 209)", out, fixed = TRUE)),
+            sum(grepl("Fail:", out, fixed = TRUE)) == 2,
+            sum(grepl("Pass (not A):", out, fixed = TRUE)) == 2,
+            stat(out, "Terminal nodes") == 2,
+            abs(stat(out, "SST") - 254.195) <= .00501,
+            abs(stat(out, "SSE") - 227.281595) < .005,
+            stat(out, "Brier") == .568, stat(out, "PRE") == .106)
+          # Direct check against all category residuals for full tree predictions.
+          pred <- predict(grade_tree, data = college_success)$predictions
+          y <- base::outer(as.character(college_success$grade_outcome), colnames(pred), FUN = "==") * 1
+          exact_brier <- mean(rowSums((y - pred)^2))
+          exact_sst <- sum(base::sweep(y, 2, colMeans(y), "-")^2)
+          exact_pre <- 1 - exact_brier * nrow(y) / exact_sst
+          precise <- capture.output(supertree(grade_tree, digits = 6))
+          stopifnot(abs(stat(precise, "Brier") - exact_brier) < 1e-6,
+                    abs(stat(precise, "PRE") - exact_pre) < 1e-6)
+          # Depth truncation still computes the displayed tree's statistics.
+          deep <- ranger(grade_outcome ~ study_hours + prior_gpa, data = college_success,
+            probability = TRUE, num.trees = 1, replace = FALSE, sample.fraction = 1,
+            mtry = 2, min.node.size = 30, seed = 32)
+          deep_out <- capture.output(supertree(deep))
+          pred <- predict(deep, data = college_success)$predictions
+          stopifnot(abs(stat(deep_out, "Brier") - mean(rowSums((y-pred)^2))) < .000501)
+          stopifnot(identical(capture.output(supertree(deep, depth = 1)), out))
+          # Legacy numeric tree, rpart, and forests: preserve exact display.
+          binary <- ranger(passed ~ study_hours + prior_gpa, data = college_success,
+            num.trees = 1, replace = FALSE, sample.fraction = 1, mtry = 2,
+            min.node.size = 30, seed = 32)
+          rp <- rpart(passed ~ study_hours, data = college_success)
+          forest <- ranger(grade_outcome ~ study_hours + prior_gpa, data = college_success,
+            probability = TRUE, num.trees = 500, mtry = 1, min.node.size = 30, seed = 32)
+          for (model in list(binary, rp, forest)) {
+            stopifnot(identical(capture.output(old_supertree(model)), capture.output(supertree(model))))
           }
+          college_success$passed_factor <- factor(college_success$passed)
+          bin_prob <- ranger(passed_factor ~ study_hours, data = college_success,
+            probability = TRUE, num.trees = 1, replace = FALSE, sample.fraction = 1,
+            min.node.size = 30, seed = 32)
+          bp <- predict(bin_prob, data = college_success)$predictions
+          bout <- capture.output(supertree(bin_prob, digits = 6))
+          stopifnot(abs(stat(bout, "Brier") - mean((college_success$passed - bp[, "1"])^2)) < 1e-6)
+          cat("\nAll single-tree, depth, binary, rpart and OOB ensemble tests passed.\n")
           RS
