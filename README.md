@@ -13,6 +13,8 @@ Parts 1–5 focus on **binary outcomes**, using whether a college student passed
 5. **[Part 4b: Bagging](Binary%20Outcomes%20Part%204b%20v7.ipynb)** — Bootstrap samples, combining predictions from multiple trees, and out-of-bag assessment.
 6. **[Part 5: Multiple Predictors and Random Forests](Binary%20Outcomes%20Part%205%20v7.ipynb)** — Trees and bagging with more than one predictor, random predictor selection, and random forests.
 
+- **[Optional Part 5b: Predicting from Similar Students — K-Nearest Neighbors](Binary%20Outcomes%20Part%205b%20v1.ipynb)** — Constructing local groups, using standardized distances with multiple predictors, exploring model flexibility, and comparing probability models on common test data (first draft; may be skipped or assigned after Part 7).
+
 7. **[Part 6: Modeling Outcomes With More Than Two Categories](Categorical%20Outcomes%20Part%206%20v1.ipynb)** — Predicting several category probabilities, indicator variables, multicategory squared prediction error and Brier score, the empty model, and bagged probability trees and random forests.
 8. **[Part 7: Gini Impurity and Decision Trees](Categorical%20Outcomes%20Part%207%20v1.ipynb)** — Categorical variation, the equivalence of Gini and Brier within fitted groups, weighted Gini for choosing splits, and a final random forest modeling challenge.
 
@@ -20,7 +22,7 @@ Throughout, students revisit sum of squared errors (SSE), mean squared error/Bri
 
 ## Choosing a path through the notebooks
 
-The notebooks are designed as modules that instructors can select for their courses. Each notebook has its own setup and loads its own copy of `college_success`; students should not need objects or model fits saved in another notebook. Conceptual prerequisites still matter: Parts 3–5 build on group models and prediction error, Parts 4b–5 build on the ideas of trees and generalization, and Part 7 builds on multicategory probability predictions and Brier scores from Part 6. Brief recaps should let instructors omit a notebook when the necessary ideas have been covered elsewhere. Optional algorithm explorations (including any future K-nearest-neighbors supplement) should not be prerequisites for the numbered sequence.
+The notebooks are designed as modules that instructors can select for their courses. Each notebook has its own setup and loads its own copy of `college_success`; students should not need objects or model fits saved in another notebook. Conceptual prerequisites still matter: Parts 3–5 build on group models and prediction error, Parts 4b–5 build on the ideas of trees and generalization, and Part 7 builds on multicategory probability predictions and Brier scores from Part 6. Brief recaps should let instructors omit a notebook when the necessary ideas have been covered elsewhere. Optional algorithm explorations should not be prerequisites for the numbered sequence. Part 5b (K-nearest neighbors) is a stand-alone supplement; Parts 6 and 7 do not depend on it.
 
 ## Dataset
 
@@ -50,4 +52,4 @@ Static figures are maintained in [`figures/`](figures/), together with SVG sourc
 
 The predictor-space and decision-tree interactive featured in Part 5 is maintained separately in [CourseKata's teaching-apps repository](https://github.com/coursekata/teaching-apps/blob/main/predictor-space-and-decision-tree.html). To enable SVG/PNG export buttons in a regular browser, open [the interactive with `?export=1`](https://coursekata.github.io/teaching-apps/predictor-space-and-decision-tree.html?export=1). Export buttons are hidden by default in student-facing views.
 
-The editorial revisions to Parts 1–7 are complete; a final clean execution of the entire series is still pending. Part 6 introduces multicategory model predictions and error. Part 7 develops the connection between squared prediction error and Gini impurity for tree splitting, including the [Gini split interactive](https://github.com/coursekata/teaching-apps/blob/main/gini-split-demo.html).
+The editorial revisions to Parts 1–7 are complete; Part 5b is a new first draft. A final clean execution of the entire series is still pending. Part 6 introduces multicategory model predictions and error. Part 7 develops the connection between squared prediction error and Gini impurity for tree splitting, including the [Gini split interactive](https://github.com/coursekata/teaching-apps/blob/main/gini-split-demo.html).
