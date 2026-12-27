@@ -13,8 +13,8 @@ Parts 1–5 focus on **binary outcomes**, using whether a college student passed
 5. **[Part 4b: Bagging](Binary%20Outcomes%20Part%204b%20v7.ipynb)** — Bootstrap samples, combining predictions from multiple trees, and out-of-bag assessment.
 6. **[Part 5: Multiple Predictors and Random Forests](Binary%20Outcomes%20Part%205%20v7.ipynb)** — Trees and bagging with more than one predictor, random predictor selection, and random forests.
 
-7. **[Part 6: Modeling Outcomes With More Than Two Categories](Categorical%20Outcomes%20Part%206%20v1.ipynb)** — Predicting several category probabilities, indicator variables, multicategory squared prediction error and Brier score, the empty model, and bagged probability trees and random forests (first draft).
-8. **[Part 7: Gini Impurity and Decision Trees](Categorical%20Outcomes%20Part%207%20v1.ipynb)** — Categorical variation, the equivalence of Gini and Brier within fitted groups, weighted Gini for choosing splits, and a final random forest modeling challenge (first draft).
+7. **[Part 6: Modeling Outcomes With More Than Two Categories](Categorical%20Outcomes%20Part%206%20v1.ipynb)** — Predicting several category probabilities, indicator variables, multicategory squared prediction error and Brier score, the empty model, and bagged probability trees and random forests.
+8. **[Part 7: Gini Impurity and Decision Trees](Categorical%20Outcomes%20Part%207%20v1.ipynb)** — Categorical variation, the equivalence of Gini and Brier within fitted groups, weighted Gini for choosing splits, and a final random forest modeling challenge.
 
 Throughout, students revisit sum of squared errors (SSE), mean squared error/Brier score, and proportional reduction in error (PRE). The sequence emphasizes the difference between fitting models and evaluating how they predict new cases.
 
@@ -26,7 +26,7 @@ The canonical simulated teaching dataset is [`data/college_success.csv`](data/co
 college_success <- read.csv("https://raw.githubusercontent.com/jimstigler/categorical-outcome-notebooks/main/data/college_success.csv")
 ```
 
-The CSV preserves the 400 students from the published Google Sheet used by Parts 1–5. On December 21, 2026, we appended one new categorical variable, `grade_outcome`, for studying outcomes with more than two categories. We then removed two unused legacy outcome variables, `final_score` and `course_outcome`, to avoid conflicting interpretations. The canonical dataset now contains nine variables: `student_id`, `section`, `study_hours`, `prior_gpa`, `homework_rate`, `pass_fail`, `passed`, `study_strategy`, and `grade_outcome`.
+All notebooks load this same CSV directly from GitHub. It preserves the 400 students from the published Google Sheet formerly used by Parts 1–5. On December 21, 2026, we appended one new categorical variable, `grade_outcome`, for studying outcomes with more than two categories. We then removed two unused legacy outcome variables, `final_score` and `course_outcome`, to avoid conflicting interpretations. The canonical dataset now contains nine variables: `student_id`, `section`, `study_hours`, `prior_gpa`, `homework_rate`, `pass_fail`, `passed`, `study_strategy`, and `grade_outcome`.
 
 | Grade outcome | Count | Proportion |
 | --- | ---: | ---: |
@@ -36,12 +36,14 @@ The CSV preserves the 400 students from the published Google Sheet used by Parts
 
 The new outcome is a simulated grade category, not a recoding of the removed legacy outcome variables. All students with `passed = 0` are assigned Fail. Among the students with `passed = 1`, the 80 highest simulated scores are assigned A and the others Pass (not A). The score is 0.65 times standardized study hours + 0.60 times standardized prior GPA + 0.40 times standardized homework rate + independent standard normal noise (Python `random.Random(32).gauss(0, 1)` in original row order; predictors standardized among passing students using population standard deviations). These choices create a relationship with the predictors without determining the grade exactly. Thus combining A and Pass (not A) always recovers the original binary `passed` outcome. For grade prediction use predictors known before the outcome, not `passed` or `pass_fail`.
 
-The original CSV was downloaded directly from the [published Google Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRF5lUbdrXBy82I2CvcbStMsF_0UkSehi1So65H-GE_haljGVcoADd_PiOdMfh9zBEkywChzRgolj3P/pub?output=csv). All 3,200 values of the eight retained original variables, the 400 new grade values, and the original row order were verified unchanged during cleanup. The earlier 11-column dataset remains available in the Git history.
+The original CSV was downloaded directly from the [published Google Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRF5lUbdrXBy82I2CvcbStMsF_0UkSehi1So65H-GE_haljGVcoADd_PiOdMfh9zBEkywChzRgolj3P/pub?output=csv). All 3,200 values of the eight retained original variables, the 400 new grade values, and the original row order were verified unchanged during cleanup. The eight shared columns and row order were verified again against the published Sheet when the notebook data sources were consolidated. The earlier 11-column dataset remains available in the Git history.
 
 ## Using the notebooks
 
-These are **instructional drafts, not a tested software release**. They use R in a Jupyter/CourseKata environment and may depend on CourseKata-specific packages, hosted datasets, and browser-based interactive figures. An internet connection is generally needed to access those resources.
+These are **instructional drafts, not a tested software release**. They use R in a Jupyter/CourseKata environment and may depend on CourseKata-specific packages, the GitHub-hosted dataset and figures, and browser-based interactive figures. An internet connection is generally needed to access those resources.
+
+Static figures are maintained in [`figures/`](figures/), together with SVG source files where available. The notebooks reference their PNGs directly from GitHub.
 
 The predictor-space and decision-tree interactive featured in Part 5 is maintained separately in [CourseKata's teaching-apps repository](https://github.com/coursekata/teaching-apps/blob/main/predictor-space-and-decision-tree.html). To enable SVG/PNG export buttons in a regular browser, open [the interactive with `?export=1`](https://coursekata.github.io/teaching-apps/predictor-space-and-decision-tree.html?export=1). Export buttons are hidden by default in student-facing views.
 
-The notebooks are under active review for instructional clarity, mathematical consistency, and execution. Part 6 introduces multicategory model predictions and error. Part 7 develops the connection between squared prediction error and Gini impurity for tree splitting.
+The editorial revisions to Parts 1–7 are complete; a final clean execution of the entire series is still pending. Part 6 introduces multicategory model predictions and error. Part 7 develops the connection between squared prediction error and Gini impurity for tree splitting, including the [Gini split interactive](https://github.com/coursekata/teaching-apps/blob/main/gini-split-demo.html).
