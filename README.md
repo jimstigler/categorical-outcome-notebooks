@@ -18,6 +18,10 @@ Parts 1–5 focus on **binary outcomes**, using whether a college student passed
 
 Throughout, students revisit sum of squared errors (SSE), mean squared error/Brier score, and proportional reduction in error (PRE). The sequence emphasizes the difference between fitting models and evaluating how they predict new cases.
 
+## Choosing a path through the notebooks
+
+The notebooks are designed as modules that instructors can select for their courses. Each notebook has its own setup and loads its own copy of `college_success`; students should not need objects or model fits saved in another notebook. Conceptual prerequisites still matter: Parts 3–5 build on group models and prediction error, Parts 4b–5 build on the ideas of trees and generalization, and Part 7 builds on multicategory probability predictions and Brier scores from Part 6. Brief recaps should let instructors omit a notebook when the necessary ideas have been covered elsewhere. Optional algorithm explorations (including any future K-nearest-neighbors supplement) should not be prerequisites for the numbered sequence.
+
 ## Dataset
 
 The canonical simulated teaching dataset is [`data/college_success.csv`](data/college_success.csv). To load it directly in R:
