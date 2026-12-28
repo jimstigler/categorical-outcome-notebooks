@@ -50,7 +50,7 @@ college_success <- read.csv("https://raw.githubusercontent.com/jimstigler/catego
 
 ## Using the notebooks
 
-These are **instructional drafts, not a tested software release**. They use R in a Jupyter/CourseKata environment and may depend on CourseKata-specific packages, the GitHub-hosted dataset and figures, and browser-based interactive figures. An internet connection is generally needed to access those resources.
+These are **instructional drafts, not a tested software release**. They use R in a Jupyter/CourseKata environment and may depend on CourseKata-specific packages, the GitHub-hosted dataset and figures, and browser-based interactive figures. An internet connection is generally needed to access those resources. Optional Part 5b also requires the `kknn` R package for its K-nearest-neighbor models.
 
 Static figures are maintained in [`figures/`](figures/), together with SVG source files where available. The notebooks reference their PNGs directly from GitHub.
 
