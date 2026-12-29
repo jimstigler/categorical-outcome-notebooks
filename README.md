@@ -1,8 +1,17 @@
 # Modeling Categorical Outcomes — CourseKata Draft Notebooks
 
-This repository contains **work-in-progress R/Jupyter notebooks** for introductory statistics and data science, using CourseKata's modeling approach. The underlying idea is that models predict outcomes and predictions can be evaluated by examining error (**DATA = MODEL + ERROR**).
+This repository contains **draft R/Jupyter notebooks ready for review** for introductory statistics and data science, using CourseKata's modeling approach. They assume familiarity with basic group models and prediction error, but no prior knowledge of machine learning. The underlying idea is that models predict outcomes and predictions can be evaluated by examining error (**DATA = MODEL + ERROR**).
 
 Parts 1–5 focus on **binary outcomes**, using whether a college student passed a course (coded 0/1) as a recurring example. Parts 6–7 extend the modeling approach to **outcomes with more than two categories**, culminating in the connection between categorical variation, Gini impurity, and squared prediction error. Students learn to model predicted probabilities, compare models, and investigate how well predictions generalize to new observations.
+
+## For reviewers
+
+We welcome feedback on the notebooks, especially:
+
+- Does the modeling storyline hold together across the sequence?
+- Is the level of difficulty appropriate for introductory statistics and data science students?
+- Do the figures and interactives help students understand how the models work?
+- Which notebooks or sections would you include, skip, or use as optional supplements in your course?
 
 ## Notebook sequence
 
@@ -16,7 +25,7 @@ Click a notebook title to view its source on GitHub, or select **Open in Playgro
 | **[Part 4a: Training and Test Error](Binary%20Outcomes%20Part%204a%20v7.ipynb)** | Tree complexity, overfitting, and evaluating predictions on data not used to fit a model. | [Open in Playground](https://play.ckbeta.org/lab/index.html?from=https%3A%2F%2Fraw.githubusercontent.com%2Fjimstigler%2Fcategorical-outcome-notebooks%2Fmain%2FBinary%2520Outcomes%2520Part%25204a%2520v7.ipynb) |
 | **[Part 4b: Bagging](Binary%20Outcomes%20Part%204b%20v7.ipynb)** | Bootstrap samples, combining predictions from multiple trees, and out-of-bag assessment. | [Open in Playground](https://play.ckbeta.org/lab/index.html?from=https%3A%2F%2Fraw.githubusercontent.com%2Fjimstigler%2Fcategorical-outcome-notebooks%2Fmain%2FBinary%2520Outcomes%2520Part%25204b%2520v7.ipynb) |
 | **[Part 5: Multiple Predictors and Random Forests](Binary%20Outcomes%20Part%205%20v7.ipynb)** | Trees and bagging with more than one predictor, random predictor selection, and random forests. | [Open in Playground](https://play.ckbeta.org/lab/index.html?from=https%3A%2F%2Fraw.githubusercontent.com%2Fjimstigler%2Fcategorical-outcome-notebooks%2Fmain%2FBinary%2520Outcomes%2520Part%25205%2520v7.ipynb) |
-| **[Optional Part 5b: Predicting from Similar Students — K-Nearest Neighbors](Binary%20Outcomes%20Part%205b%20v1.ipynb)** | Constructing local groups, using standardized distances with multiple predictors, exploring model flexibility, and comparing probability models on common test data (first draft; may be skipped or assigned after Part 7). | [Open in Playground](https://play.ckbeta.org/lab/index.html?from=https%3A%2F%2Fraw.githubusercontent.com%2Fjimstigler%2Fcategorical-outcome-notebooks%2Fmain%2FBinary%2520Outcomes%2520Part%25205b%2520v1.ipynb) |
+| **[Optional Part 5b: Predicting from Similar Students — K-Nearest Neighbors](Binary%20Outcomes%20Part%205b%20v1.ipynb)** | Constructing local groups, using standardized distances with multiple predictors, exploring model flexibility and overfitting, and comparing probability models on common test data (may be skipped or assigned after Part 7). | [Open in Playground](https://play.ckbeta.org/lab/index.html?from=https%3A%2F%2Fraw.githubusercontent.com%2Fjimstigler%2Fcategorical-outcome-notebooks%2Fmain%2FBinary%2520Outcomes%2520Part%25205b%2520v1.ipynb) |
 | **[Part 6: Modeling Outcomes With More Than Two Categories](Categorical%20Outcomes%20Part%206%20v1.ipynb)** | Predicting several category probabilities, indicator variables, multicategory squared prediction error and Brier score, the empty model, and bagged probability trees and random forests. | [Open in Playground](https://play.ckbeta.org/lab/index.html?from=https%3A%2F%2Fraw.githubusercontent.com%2Fjimstigler%2Fcategorical-outcome-notebooks%2Fmain%2FCategorical%2520Outcomes%2520Part%25206%2520v1.ipynb) |
 | **[Part 7: Gini Impurity and Decision Trees](Categorical%20Outcomes%20Part%207%20v1.ipynb)** | Categorical variation, the equivalence of Gini and Brier within fitted groups, weighted Gini for choosing splits, and a final random forest modeling challenge. | [Open in Playground](https://play.ckbeta.org/lab/index.html?from=https%3A%2F%2Fraw.githubusercontent.com%2Fjimstigler%2Fcategorical-outcome-notebooks%2Fmain%2FCategorical%2520Outcomes%2520Part%25207%2520v1.ipynb) |
 
@@ -54,6 +63,18 @@ These are **instructional drafts, not a tested software release**. They use R in
 
 Static figures are maintained in [`figures/`](figures/), together with SVG source files where available. The notebooks reference their PNGs directly from GitHub.
 
-The predictor-space and decision-tree interactive featured in Part 5 is maintained separately in [CourseKata's teaching-apps repository](https://github.com/coursekata/teaching-apps/blob/main/predictor-space-and-decision-tree.html). To enable SVG/PNG export buttons in a regular browser, open [the interactive with `?export=1`](https://coursekata.github.io/teaching-apps/predictor-space-and-decision-tree.html?export=1). Export buttons are hidden by default in student-facing views.
+## Explore the interactives
 
-The editorial revisions to Parts 1–7 are complete; Part 5b is a new first draft. A final clean execution of the entire series is still pending. Part 6 introduces multicategory model predictions and error. Part 7 develops the connection between squared prediction error and Gini impurity for tree splitting, including the [Gini split interactive](https://github.com/coursekata/teaching-apps/blob/main/gini-split-demo.html).
+These can be opened directly in a browser without running a notebook:
+
+| Interactive | Notebook |
+| --- | --- |
+| [Predictor space and decision trees](https://coursekata.github.io/teaching-apps/predictor-space-and-decision-tree.html) | Part 5 |
+| [KNN with one predictor](https://coursekata.github.io/teaching-apps/knn-neighbors-demo.html?predictors=1) | Part 5b |
+| [KNN with two predictors](https://coursekata.github.io/teaching-apps/knn-neighbors-demo.html?predictors=2) | Part 5b |
+| [KNN model flexibility and prediction error](https://coursekata.github.io/teaching-apps/knn-overfitting-demo.html) | Part 5b |
+| [How ranger searches for the best split](https://coursekata.github.io/teaching-apps/gini-split-demo.html?predictor=study_hours) | Part 7 |
+
+The source files are maintained in [CourseKata's teaching-apps repository](https://github.com/coursekata/teaching-apps). For the predictor-space and decision-tree interactive, [add `?export=1`](https://coursekata.github.io/teaching-apps/predictor-space-and-decision-tree.html?export=1) to enable SVG/PNG export buttons in a regular browser.
+
+The notebooks are revised and ready for review; a final clean execution of the entire series is still pending.
