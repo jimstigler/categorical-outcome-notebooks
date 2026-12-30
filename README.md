@@ -78,3 +78,5 @@ These can be opened directly in a browser without running a notebook:
 The source files are maintained in [CourseKata's teaching-apps repository](https://github.com/coursekata/teaching-apps). For the predictor-space and decision-tree interactive, [add `?export=1`](https://coursekata.github.io/teaching-apps/predictor-space-and-decision-tree.html?export=1) to enable SVG/PNG export buttons in a regular browser.
 
 The notebooks are revised and ready for review; a final clean execution of the entire series is still pending.
+
+For future notebook development, see the [CourseKata Notebook Authoring Guide](NOTEBOOK_AUTHORING_GUIDE.md).
